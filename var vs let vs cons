@@ -1,0 +1,11 @@
+const browserVersion = "Chrome"; // global
+
+function getBrowserVersion() {
+    if (browserVersion === "Chrome") {
+        var browserVersion = "Edge"; // local variable, declared inside the if block
+        console.log("Inside block: " + browserVersion);
+    }
+    console.log("Outside block: " + browserVersion); // still accessible (var is function-scoped)
+}
+
+getBrowserVersion();
