@@ -1,0 +1,22 @@
+function sOddOrEven(){
+    var number = 11; // local variable, declared inside the functio
+    if(number%2 ===0){
+        console.log("Even number");}
+        else{
+            console.log("Odd number");
+    }
+}
+
+sOddOrEven()
+
+
+function sOddOrEven(){
+    var number = 12; // local variable, declared inside the functio
+    if(number%2 ===0){
+        console.log("Even number");}
+        else{
+            console.log("Odd number");
+    }
+}
+
+sOddOrEven()
