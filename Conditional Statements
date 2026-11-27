@@ -1,0 +1,30 @@
+function launchBrowser(browserName){
+
+   if(browserName === "Chrome"){ 
+        console.log("You are using Chrome.");
+    } else{
+        console.log("You are using " +  browserName);
+    }
+
+}
+launchBrowser("edge");
+
+function runTests(testType){
+    switch(testType){
+        case "smoke":
+            console.log("Running Smoke tests.");
+            break;
+        case "Sanity":
+            console.log("Running Sanity tests.");
+            break;
+        case "regression":
+            console.log("Running regression tests.");
+            break;
+        default:
+            console.log("Smoke tests are running by default.");
+    }
+}
+runTests("Sanity");
+
+
+
