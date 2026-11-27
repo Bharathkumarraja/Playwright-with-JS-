@@ -1,0 +1,17 @@
+
+function numbers(num1){
+    
+    if(num1 > 0){
+        return "Positive number"
+
+    } else if(num1 < 0){
+        return "Negative number";
+    }
+    else if(num1=== 0){
+        return "Zero";
+    }
+    }
+    let num1 = 10;
+    console.log(numbers(num1));
+    
+
